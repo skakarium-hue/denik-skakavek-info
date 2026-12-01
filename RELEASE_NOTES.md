@@ -1,19 +1,20 @@
-# Deník skákavek 1.0.18-beta
+# Deník skákavek 1.0.19-beta
 
-- Opravené centrování pavoučka ve fotografiích, i když je blízko okraje snímku. Automatika méně upřednostňuje rozlehlé texturované pozadí.
-- V galerii karty přibylo tlačítko **Upravit výřez**. Tahem označte celého pavoučka včetně nožiček; klepnutím výběr přesunete a posuvníkem změníte jeho velikost. K dispozici jsou dva náhledy a návrat k automatice.
-- Uložený výřez se používá v náhledech, kartách, galerii, propojených předcích i tisku rodokmenu a přenáší se se zálohou. Původní fotografie zůstávají uložené v plném rozsahu.
+- V hlavním přehledu cen se standardně zobrazují jen nabídky s nedávno ověřenou dostupností. Vyprodané, starší a neověřené položky lze zobrazit přepínačem a nadále zůstávají v historii.
+- Nové kontroly vyžadují čerstvý obsah stránky. Rozpoznávání zachytí více podob „out of stock“, „vyprodáno“ a ukončených inzerátů v evropských jazycích. Dostupnost jiných doporučených produktů a nevybrané vyprodané varianty nepřepíšou stav hlavního produktu.
+- Novější záznam o vyprodání má přednost před starší nabídkou skladem z jiné země nebo kontroly. Výběr historické kontroly neobnoví starou dostupnost v aktuálním přehledu. Zobrazení vyprodaných či starších nabídek je nezapočítá do aktuálního výpočtu.
+- Předchozí cenová historie zůstává zachovaná. Po aktualizaci spusťte **Hledat nabídky**, aby se starší uložené výsledky ověřily novým filtrem. Sdílené limity a ukládání výsledků zůstávají stejné; dostupnost se vztahuje k uvedenému času kontroly.
 
-Před aktualizací exportujte zálohu chovu. APK instalujte přes dosavadní aplikaci.
+Před aktualizací exportujte zálohu chovu a APK nainstalujte přes dosavadní aplikaci.
 
 ## English
 
-Photo framing now centres the selected spider even near image edges. Automatic framing gives less preference to large textured background regions. Use **Adjust crop** in the profile gallery to select the whole spider and check wide and square previews. Saved crops apply across profile photos and linked pedigree photos and survive backup export/import; original image bytes stay intact.
+Price search defaults to recently verified available offers. Sold-out, older and unverified offers remain accessible through a toggle and in history. New collections request fresh page content, and newer sold-out evidence prevents older country results from reappearing as available. Historical checks retain their original data. After updating, run **Search offers** to recheck older saved results. Availability refers to the displayed check time; shared cache and quotas remain unchanged.
 
 ## Deutsch
 
-Der Fotoausschnitt richtet die ausgewählte Spinne auch am Bildrand mittig aus. Über **Ausschnitt anpassen** in der Galerie kann die ganze Spinne ausgewählt und in zwei Vorschauen geprüft werden. Der Ausschnitt wird in Tierkarten, Galerie und verknüpften Stammbaumfotos verwendet und in Sicherungen gespeichert. Originalfotos bleiben erhalten.
+Die Preissuche zeigt standardmäßig nur Angebote mit kürzlich geprüfter Verfügbarkeit. Ausverkaufte, ältere und ungeprüfte Angebote bleiben über eine Option und im Verlauf sichtbar. Neue Prüfungen verwenden frische Seiteninhalte; neuere Hinweise auf ausverkaufte Tiere haben Vorrang vor älteren Angeboten. Nach dem Update **Angebote suchen** ausführen. Die Verfügbarkeit bezieht sich auf die angezeigte Prüfzeit.
 
 ## Français
 
-Le cadrage centre l’araignée sélectionnée, même près du bord de l’image. **Ajuster le cadrage** dans la galerie permet de sélectionner toute l’araignée et de vérifier deux aperçus. Le cadrage est utilisé dans les fiches, la galerie et les photos liées du pedigree et est conservé dans les sauvegardes. Les photos originales sont préservées.
+La recherche de prix affiche par défaut les offres dont la disponibilité a été récemment vérifiée. Les offres épuisées, anciennes et non vérifiées restent accessibles via une option et dans l’historique. Les nouvelles vérifications demandent du contenu récent et les preuves plus récentes d’indisponibilité priment sur les anciennes offres. Après la mise à jour, lancez **Rechercher des offres**. La disponibilité se rapporte à l’heure de vérification affichée.

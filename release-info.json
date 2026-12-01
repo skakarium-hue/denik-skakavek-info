@@ -1,12 +1,12 @@
 {
-  "version": "1.0.18-beta",
-  "versionCode": 29,
+  "version": "1.0.19-beta",
+  "versionCode": 30,
   "package": "cz.skakarium.denik.offline",
-  "file": "Denik_skakavek_1.0.18-beta.apk",
-  "sizeBytes": 22836633,
-  "sha256": "b5ac54a1babf5aee9d235e2c0a12db0c096c89d8ffec451dbb13c0726225e1ce",
-  "sourceCommit": "22d2af659916d3bcd14dbc861fa5e776d22455bd",
+  "file": "Denik_skakavek_1.0.19-beta.apk",
+  "sizeBytes": 22837649,
+  "sha256": "ed956477fcb8cb4d1d619cdde592b1fdf440e4992b20ce093048794bfa7998ab",
+  "sourceCommit": "090b701d93a102bd99a1670de0de6ce0e9233755",
   "builtAt": "2026-12-01",
   "channel": "beta",
-  "sourceMergeCommit": "6148e54b8cb2b28d569335e0cd7b943b5fa7b33f"
+  "sourceMergeCommit": "6e5c546e0697fa740c3a3a585edfa11bf0476272"
 }
