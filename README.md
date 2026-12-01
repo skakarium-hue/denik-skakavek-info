@@ -4,7 +4,7 @@ Přehledný pomocník pro každodenní péči o skákavky i plánování chovu. 
 
 ## Stáhnout aplikaci pro Android
 
-**[⬇ Stáhnout Deník skákavek 1.0.15-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.15-beta/Denik_skakavek_1.0.15-beta.apk)**
+**[⬇ Stáhnout Deník skákavek 1.0.16-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.16-beta/Denik_skakavek_1.0.16-beta.apk)**
 
 [Všechna vydání a instalační soubory](https://github.com/skakarium-hue/denik-skakavek-info/releases)
 
@@ -45,12 +45,12 @@ Použijte [Issues](https://github.com/skakarium-hue/denik-skakavek-info/issues).
 
 ## Ověření souboru
 
-Verze: **1.0.15-beta** · sestavení: **25** · velikost APK: **22 831 313 bajtů**.
+Verze: **1.0.16-beta** · sestavení: **26** · velikost APK: **22 832 941 bajtů**.
 
 Kontrolní součet SHA-256 instalačního souboru:
 
 ```text
-9d230ee901d796e8aa79201f5085b5d5be157850e465b1c97cb8cc2e6dfdd2f4
+dd2837729e4780123b0affe9600dc6d746868bbe161c2a6b31d5b4312915197d
 ```
 
 Soubor `SHA256SUMS.txt` je přiložen také u vydání. Pro instalaci stáhněte `.apk`, nikoli automaticky nabízený archiv „Source code“.
@@ -61,13 +61,29 @@ Soubor `SHA256SUMS.txt` je přiložen také u vydání. Pro instalaci stáhněte
 
 **Jumping Spider Diary by Skákárium** helps keep individual spider records, photos, feeding and molt logs, instars, pedigrees and clutch records in one place. It also provides printable record cards, backup export/import, shared guides and appearance settings.
 
-**[Download the Android app — 1.0.15-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.15-beta/Denik_skakavek_1.0.15-beta.apk)**
+**[Download the Android app — 1.0.16-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.16-beta/Denik_skakavek_1.0.16-beta.apk)**
 
 This is an Android beta distributed as an APK. Open the downloaded file on your Android phone or tablet and follow the installation prompts. Before updating, export and keep a backup of your records. Install over the existing app; do not uninstall it to resolve an update problem before protecting your local data.
 
 Records are stored on your device. Sign-in and online services need an internet connection. Price search is being improved and may not cover all listings. Google Play, iPhone/iPad and web releases are possible future developments.
 
 Optional support is available in the app settings. Contributions do not unlock extra features. Suggestions and bug reports are welcome through [Issues](https://github.com/skakarium-hue/denik-skakavek-info/issues).
+
+## Deutsch
+
+**Springspinnen-Tagebuch von Skákárium** für Einzeltiere, Fütterung, Häutungen, Stammbäume und Gelege. Die Android-Version bietet den Export und die Wiederherstellung von Sicherungen sowie druckbare Tierkarten mit Stammbaum.
+
+[Android-App herunterladen — 1.0.16-beta](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.16-beta/Denik_skakavek_1.0.16-beta.apk)
+
+Der Stammbaumdruck verwendet jetzt die gewählte Farbpalette der App, sowohl mit als auch ohne Fotos. In der Dokumentenverwaltung kann der Eigentümer Titel und Beschreibungen auf Tschechisch, Englisch, Französisch und Deutsch hinterlegen und bearbeiten. Bestehende eigene PDF-Dateien werden dabei nicht verändert. Vor einer Aktualisierung bitte die Bestandsdaten sichern und die APK über die bisherige Installation installieren.
+
+## Français
+
+**Le journal des araignées sauteuses de Skákárium** regroupe les fiches individuelles, les repas, les mues, les pedigrees et les pontes. La version Android permet d’exporter et de restaurer des sauvegardes et d’imprimer une fiche avec pedigree.
+
+[Télécharger l’application Android — 1.0.16-beta](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.16-beta/Denik_skakavek_1.0.16-beta.apk)
+
+L’impression du pedigree reprend désormais la palette de couleurs choisie dans l’application, avec ou sans photos. Le propriétaire peut renseigner et modifier les titres et descriptions des documents en tchèque, anglais, français et allemand. Le contenu des PDF existants reste inchangé. Avant une mise à jour, sauvegardez vos données et installez l’APK sur l’application déjà présente.
 
 ## Informační stránky a kontakt
 
