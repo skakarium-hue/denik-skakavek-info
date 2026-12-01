@@ -1,0 +1,11 @@
+{
+  "version": "1.0.15-beta",
+  "versionCode": 25,
+  "package": "cz.skakarium.denik.offline",
+  "file": "Denik_skakavek_1.0.15-beta.apk",
+  "sizeBytes": 22831313,
+  "sha256": "9d230ee901d796e8aa79201f5085b5d5be157850e465b1c97cb8cc2e6dfdd2f4",
+  "sourceCommit": "ca7df21d100d106713ff9b419de52fa4cb7ab780",
+  "builtAt": "2026-11-30",
+  "channel": "beta"
+}

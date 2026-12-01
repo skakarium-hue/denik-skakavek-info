@@ -1,0 +1,45 @@
+name: Publish Android beta
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.release-parts/**'
+      - '.github/workflows/publish-android-beta.yml'
+      - 'SHA256SUMS.txt'
+      - 'RELEASE_NOTES.md'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-android-beta
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out distribution files
+        uses: actions/checkout@v4
+      - name: Assemble and verify APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/skakarium-release"
+          cat .release-parts/Denik_skakavek_1.0.15-beta.apk.part01 .release-parts/Denik_skakavek_1.0.15-beta.apk.part02 .release-parts/Denik_skakavek_1.0.15-beta.apk.part03 .release-parts/Denik_skakavek_1.0.15-beta.apk.part04 > "$RUNNER_TEMP/skakarium-release/Denik_skakavek_1.0.15-beta.apk"
+          cp SHA256SUMS.txt "$RUNNER_TEMP/skakarium-release/SHA256SUMS.txt"
+          cd "$RUNNER_TEMP/skakarium-release"
+          sha256sum -c SHA256SUMS.txt
+          test "$(stat -c %s Denik_skakavek_1.0.15-beta.apk)" = "22831313"
+      - name: Publish beta release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          apk="$RUNNER_TEMP/skakarium-release/Denik_skakavek_1.0.15-beta.apk"
+          sums="$RUNNER_TEMP/skakarium-release/SHA256SUMS.txt"
+          if gh release view v1.0.15-beta >/dev/null 2>&1; then
+            gh release upload v1.0.15-beta "$apk" "$sums" --clobber
+          else
+            gh release create v1.0.15-beta "$apk" "$sums" --prerelease --target "$GITHUB_SHA" --title "Deník skákavek 1.0.15-beta · Android" --notes-file RELEASE_NOTES.md
+          fi
