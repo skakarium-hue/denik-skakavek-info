@@ -1,25 +1,19 @@
-# Deník skákavek 1.0.17-beta
+# Deník skákavek 1.0.18-beta
 
-- Titulní stránka ukazuje aktuální datum místo názvu Phidippus regius. Úvodní popis platí pro všechny skákavky.
-- Datum se zobrazuje ve zvoleném jazyce (CZ, EN, DE, FR) a obnovuje se o půlnoci nebo po návratu do aplikace.
-- Dole pod autorským podpisem je číslo verze. Android jej načítá z nainstalované aplikace.
+- Opravené centrování pavoučka ve fotografiích, i když je blízko okraje snímku. Automatika méně upřednostňuje rozlehlé texturované pozadí.
+- V galerii karty přibylo tlačítko **Upravit výřez**. Tahem označte celého pavoučka včetně nožiček; klepnutím výběr přesunete a posuvníkem změníte jeho velikost. K dispozici jsou dva náhledy a návrat k automatice.
+- Uložený výřez se používá v náhledech, kartách, galerii, propojených předcích i tisku rodokmenu a přenáší se se zálohou. Původní fotografie zůstávají uložené v plném rozsahu.
 
-Nainstalujte APK jako aktualizaci stávající aplikace. Před aktualizací si exportujte zálohu chovu.
+Před aktualizací exportujte zálohu chovu. APK instalujte přes dosavadní aplikaci.
 
 ## English
 
-The home header shows the current device date instead of a single species name. The date follows the selected language and refreshes at midnight or on return. The installed app version appears below the author credit in the footer.
-
-Install over your existing app and export a backup before updating.
+Photo framing now centres the selected spider even near image edges. Automatic framing gives less preference to large textured background regions. Use **Adjust crop** in the profile gallery to select the whole spider and check wide and square previews. Saved crops apply across profile photos and linked pedigree photos and survive backup export/import; original image bytes stay intact.
 
 ## Deutsch
 
-Die Startseite zeigt das aktuelle Datum des Geräts statt eines einzelnen Artnamens. Das Datum richtet sich nach der gewählten Sprache und wird um Mitternacht oder bei der Rückkehr zur App aktualisiert. Die installierte App-Version steht unten unter dem Namen der Autorin.
-
-Vor der Aktualisierung die Bestandsdaten sichern und die APK über die bisherige Installation installieren.
+Der Fotoausschnitt richtet die ausgewählte Spinne auch am Bildrand mittig aus. Über **Ausschnitt anpassen** in der Galerie kann die ganze Spinne ausgewählt und in zwei Vorschauen geprüft werden. Der Ausschnitt wird in Tierkarten, Galerie und verknüpften Stammbaumfotos verwendet und in Sicherungen gespeichert. Originalfotos bleiben erhalten.
 
 ## Français
 
-La page d’accueil affiche la date actuelle de l’appareil à la place du nom d’une seule espèce. La date suit la langue choisie et s’actualise à minuit ou au retour dans l’application. La version installée apparaît sous le nom de l’autrice en bas de page.
-
-Sauvegardez vos données avant la mise à jour et installez l’APK sur l’application existante.
+Le cadrage centre l’araignée sélectionnée, même près du bord de l’image. **Ajuster le cadrage** dans la galerie permet de sélectionner toute l’araignée et de vérifier deux aperçus. Le cadrage est utilisé dans les fiches, la galerie et les photos liées du pedigree et est conservé dans les sauvegardes. Les photos originales sont préservées.

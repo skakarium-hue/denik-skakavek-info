@@ -24,11 +24,11 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/skakarium-release"
-          cat .release-parts/Denik_skakavek_1.0.17-beta.apk.part01 .release-parts/Denik_skakavek_1.0.17-beta.apk.part02 .release-parts/Denik_skakavek_1.0.17-beta.apk.part03 .release-parts/Denik_skakavek_1.0.17-beta.apk.part04 > "$RUNNER_TEMP/skakarium-release/Denik_skakavek_1.0.17-beta.apk"
+          cat .release-parts/Denik_skakavek_1.0.18-beta.apk.part01 .release-parts/Denik_skakavek_1.0.18-beta.apk.part02 .release-parts/Denik_skakavek_1.0.18-beta.apk.part03 .release-parts/Denik_skakavek_1.0.18-beta.apk.part04 > "$RUNNER_TEMP/skakarium-release/Denik_skakavek_1.0.18-beta.apk"
           cp SHA256SUMS.txt "$RUNNER_TEMP/skakarium-release/SHA256SUMS.txt"
           cd "$RUNNER_TEMP/skakarium-release"
           sha256sum -c SHA256SUMS.txt
-          test "$(stat -c %s Denik_skakavek_1.0.17-beta.apk)" = "22833461"
+          test "$(stat -c %s Denik_skakavek_1.0.18-beta.apk)" = "22836633"
       - name: Publish beta release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -36,10 +36,10 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          apk="$RUNNER_TEMP/skakarium-release/Denik_skakavek_1.0.17-beta.apk"
+          apk="$RUNNER_TEMP/skakarium-release/Denik_skakavek_1.0.18-beta.apk"
           sums="$RUNNER_TEMP/skakarium-release/SHA256SUMS.txt"
-          if gh release view v1.0.17-beta >/dev/null 2>&1; then
-            gh release upload v1.0.17-beta "$apk" "$sums" --clobber
+          if gh release view v1.0.18-beta >/dev/null 2>&1; then
+            gh release upload v1.0.18-beta "$apk" "$sums" --clobber
           else
-            gh release create v1.0.17-beta "$apk" "$sums" --prerelease --target "$GITHUB_SHA" --title "Deník skákavek 1.0.17-beta · Android" --notes-file RELEASE_NOTES.md
+            gh release create v1.0.18-beta "$apk" "$sums" --prerelease --target "$GITHUB_SHA" --title "Deník skákavek 1.0.18-beta · Android" --notes-file RELEASE_NOTES.md
           fi
