@@ -2,13 +2,15 @@
 
 Přehledný pomocník pro každodenní péči o skákavky i plánování chovu. Na jednom místě uchovává informace, které se jinak snadno ztratí mezi poznámkami, fotografiemi a papírovými záznamy. Hodí se pro jednu skákavku i větší osminohou partu.
 
-## Stáhnout aplikaci pro Android
+## Otevřít web nebo stáhnout Android
 
-**[⬇ Stáhnout Deník skákavek 1.0.19-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.19-beta/Denik_skakavek_1.0.19-beta.apk)**
+**[Otevřít webový Deník skákavek na Spidary](https://spidary.com/)**
+
+**[⬇ Stáhnout Deník skákavek 1.0.22-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.22-beta/Denik_skakavek_1.0.22-beta.apk)**
 
 [Všechna vydání a instalační soubory](https://github.com/skakarium-hue/denik-skakavek-info/releases)
 
-Aktuálně je dostupná **testovací verze pro telefony a tablety s Androidem**. Aplikace se instaluje přímo ze souboru APK. Vydání na Google Play, verze pro iPhone/iPad a webová verze jsou možnosti dalšího vývoje.
+Aktuálně je dostupná **testovací verze pro telefony a tablety s Androidem**. Aplikace se instaluje přímo ze souboru APK. Vydání na Google Play a verze pro iPhone/iPad jsou možnosti dalšího vývoje.
 
 Nově titulní stránka zobrazuje aktuální datum podle zařízení. Číslo verze najdete dole pod autorským podpisem.
 
@@ -37,11 +39,11 @@ Součástí projektu je také porovnávání nabídek a historie cen. Tuto onlin
 
 Při aktualizaci nejprve vytvořte zálohu přes **Účet → Účet a zálohy** a uchovejte ji i mimo zařízení. Novou verzi instalujte jako aktualizaci stávající aplikace. Pokud Android aktualizaci odmítne, aplikaci před vyřešením příčiny neodinstalovávejte: odinstalace může smazat místní evidenci.
 
-Evidence je uložená v zařízení. Přihlášení a online funkce vyžadují připojení k internetu. Stažení APK neslouží jako záloha vlastních dat.
+Evidence je dostupná offline. Pro propojení se přihlas stejným účtem na webu i v Androidu a zapni synchronizaci v **Účet → Účet a zálohy** jednou na každém zařízení. Začni tam, kde máš aktuální evidenci. Poté se karty, péče, rodokmeny, snůšky a fotografie přenášejí automaticky oběma směry.
 
 ## Podpora a další vývoj
 
-Deník vzniká jako hobbyprojekt pod značkou Skákárium. Dobrovolná podpora v nastavení aplikace může pomoci s vydáním na Google Play a v App Storu, přípravou webové verze, větším online úložištěm a průběžným vývojem. Jde o plánované možnosti, jejichž pořadí záleží na náročnosti a dostupných prostředcích.
+Deník vzniká jako hobbyprojekt pod značkou Skákárium. Dobrovolná podpora v nastavení aplikace může pomoci s vydáním na Google Play a v App Storu, provozem webové verze, větším online úložištěm a průběžným vývojem. Jde o plánované možnosti, jejichž pořadí záleží na náročnosti a dostupných prostředcích.
 
 Výši příspěvku si každý určuje sám. Za příspěvek se neodemykají žádné zvláštní funkce. Pomáhají také nápady, zpětná vazba a hlášení chyb.
 
@@ -51,12 +53,12 @@ Použijte [Issues](https://github.com/skakarium-hue/denik-skakavek-info/issues).
 
 ## Ověření souboru
 
-Verze: **1.0.19-beta** · sestavení: **30** · velikost APK: **22 837 649 bajtů**.
+Verze: **1.0.22-beta** · sestavení: **33** · velikost APK: **22 849 649 bajtů**.
 
 Kontrolní součet SHA-256 instalačního souboru:
 
 ```text
-ed956477fcb8cb4d1d619cdde592b1fdf440e4992b20ce093048794bfa7998ab
+64596741adde92966b84067bd3ced4575db3d86b378bd62359059aee0cd22b16
 ```
 
 Soubor `SHA256SUMS.txt` je přiložen také u vydání. Pro instalaci stáhněte `.apk`, nikoli automaticky nabízený archiv „Source code“.
@@ -67,11 +69,11 @@ Soubor `SHA256SUMS.txt` je přiložen také u vydání. Pro instalaci stáhněte
 
 **Jumping Spider Diary by Skákárium** helps keep individual spider records, photos, feeding and molt logs, instars, pedigrees and clutch records in one place. It also provides printable record cards, backup export/import, shared guides and appearance settings.
 
-**[Download the Android app — 1.0.19-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.19-beta/Denik_skakavek_1.0.19-beta.apk)**
+**[Download the Android app — 1.0.22-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.22-beta/Denik_skakavek_1.0.22-beta.apk)**
 
 This is an Android beta distributed as an APK. Open the downloaded file on your Android phone or tablet and follow the installation prompts. Before updating, export and keep a backup of your records. Install over the existing app; do not uninstall it to resolve an update problem before protecting your local data.
 
-Records are stored on your device. Sign-in and online services need an internet connection. Price search is being improved and may not cover all listings. Google Play, iPhone/iPad and web releases are possible future developments.
+Records are stored on your device. Sign-in and online services need an internet connection. Price search is being improved and may not cover all listings. Google Play and iPhone/iPad releases are possible future developments. Open [Spidary on the web](https://spidary.com/) and enable sync once per device to keep records and photos in sync across Android and the web.
 
 The home page shows the current device date, and the footer displays the installed app version below the author credit.
 
@@ -85,7 +87,7 @@ Price search now defaults to recently verified available offers. Sold-out, older
 
 **Springspinnen-Tagebuch von Skákárium** für Einzeltiere, Fütterung, Häutungen, Stammbäume und Gelege. Die Android-Version bietet den Export und die Wiederherstellung von Sicherungen sowie druckbare Tierkarten mit Stammbaum.
 
-[Android-App herunterladen — 1.0.19-beta](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.19-beta/Denik_skakavek_1.0.19-beta.apk)
+[Android-App herunterladen — 1.0.22-beta](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.22-beta/Denik_skakavek_1.0.22-beta.apk)
 
 Die Startseite zeigt das aktuelle Datum des Geräts. Unter dem Namen der Autorin steht die installierte App-Version.
 
@@ -99,7 +101,7 @@ Die Preissuche zeigt standardmäßig nur Angebote mit kürzlich geprüfter Verf�
 
 **Le journal des araignées sauteuses de Skákárium** regroupe les fiches individuelles, les repas, les mues, les pedigrees et les pontes. La version Android permet d’exporter et de restaurer des sauvegardes et d’imprimer une fiche avec pedigree.
 
-[Télécharger l’application Android — 1.0.19-beta](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.19-beta/Denik_skakavek_1.0.19-beta.apk)
+[Télécharger l’application Android — 1.0.22-beta](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.22-beta/Denik_skakavek_1.0.22-beta.apk)
 
 La page d’accueil affiche la date actuelle de l’appareil. La version installée apparaît sous le nom de l’autrice en bas de page.
 
