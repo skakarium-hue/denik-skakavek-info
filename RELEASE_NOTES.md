@@ -1,22 +1,22 @@
-# Deník skákavek 1.0.23-beta
+# Deník skákavek 1.0.24-beta
 
-- Polština je dostupná ve webovém deníku i v aplikaci pro Android. V nabídce jazyků vyber **Polski**.
-- Polské rozhraní zahrnuje karty, péči, rodokmeny, tištěné štítky a nastavení. Ke sdíleným dokumentům lze přidat polské názvy a popisy.
+- Web a webový deník mají informační okno **Cookies a místní úložiště**. Android zobrazuje **Úložiště a soukromí**.
+- Okno je dostupné v češtině, angličtině, němčině, francouzštině a polštině. Znovu ho otevřeš z patičky webu nebo v deníku přes **Účet → Soukromí**.
 
-Před aktualizací exportuj zálohu. APK nainstaluj přes stávající aplikaci.
+Aktualizaci nainstaluj přes stávající aplikaci. Zálohu najdeš v části **Účet a zálohy**.
 
 ## English
 
-The web journal and Android app now support Polish. Choose **Polski** in the language menu. The translation covers profiles, care, pedigrees, printed labels and settings. Shared documents can have Polish titles and descriptions.
+The website and web journal now show **Cookies and local storage**. On Android, the notice is called **Storage and privacy**. It is available in all five languages and can be reopened in the website footer or under **Account → Privacy**.
 
 ## Deutsch
 
-Im Web-Tagebuch und in der Android-App steht jetzt Polnisch zur Verfügung. Wähle **Polski** im Sprachmenü. Auch Tierkarten, Pflege, Stammbäume, Etiketten und Einstellungen sind auf Polnisch verfügbar.
+Auf der Website und im Web-Tagebuch gibt es den Hinweis **Cookies und lokaler Speicher**. Auf Android heißt er **Speicherung und Datenschutz**. Er ist in allen fünf Sprachen verfügbar und lässt sich unten auf der Website oder unter **Konto → Datenschutz** erneut öffnen.
 
 ## Français
 
-Le polonais est disponible dans le journal web et dans l’application Android. Choisis **Polski** dans le menu des langues. Les fiches, les soins, les pedigrees, les étiquettes et les paramètres sont traduits.
+Le site et le journal web affichent une notice **Cookies et stockage local**. Sur Android, elle s’intitule **Stockage et confidentialité**. Elle est disponible dans les cinq langues et reste accessible en bas du site ou dans **Compte → Confidentialité**.
 
 ## Polski
 
-Dziennik w przeglądarce i aplikacja Android obsługują język polski. W menu wybierz **Polski**. Tłumaczenie obejmuje karty, opiekę, rodowody, wydruki etykiet i ustawienia. Do udostępnionych dokumentów można dodać polskie tytuły i opisy.
+Strona i dziennik w przeglądarce pokazują informację **Pliki cookie i pamięć lokalna**. Na Androidzie ma ona nazwę **Pamięć i prywatność**. Jest dostępna w pięciu językach i można ją ponownie otworzyć w stopce strony lub w sekcji **Konto → Prywatność**.
