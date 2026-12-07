@@ -4,11 +4,11 @@ Přehledný pomocník pro každodenní péči o skákavky i plánování chovu. 
 
 ## Otevřít web nebo stáhnout Android
 
-**[Otevřít webový Deník skákavek na Spidary](https://spidary.com/)**
+**[Otevřít webový Deník skákavek na Spidary](https://spidary.com/denik/)**
 
 **[⬇ Stáhnout Deník skákavek 1.0.22-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.22-beta/Denik_skakavek_1.0.22-beta.apk)**
 
-[Všechna vydání a instalační soubory](https://github.com/skakarium-hue/denik-skakavek-info/releases)
+[Úvodní stránka Spidary](https://spidary.com/) · [Všechna vydání a instalační soubory](https://github.com/skakarium-hue/denik-skakavek-info/releases)
 
 Aktuálně je dostupná **testovací verze pro telefony a tablety s Androidem**. Aplikace se instaluje přímo ze souboru APK. Vydání na Google Play a verze pro iPhone/iPad jsou možnosti dalšího vývoje.
 
@@ -73,7 +73,7 @@ Soubor `SHA256SUMS.txt` je přiložen také u vydání. Pro instalaci stáhněte
 
 This is an Android beta distributed as an APK. Open the downloaded file on your Android phone or tablet and follow the installation prompts. Before updating, export and keep a backup of your records. Install over the existing app; do not uninstall it to resolve an update problem before protecting your local data.
 
-Records are stored on your device. Sign-in and online services need an internet connection. Price search is being improved and may not cover all listings. Google Play and iPhone/iPad releases are possible future developments. Open [Spidary on the web](https://spidary.com/) and enable sync once per device to keep records and photos in sync across Android and the web.
+Records are stored on your device. Sign-in and online services need an internet connection. Price search is being improved and may not cover all listings. Google Play and iPhone/iPad releases are possible future developments. Open [Spidary on the web](https://spidary.com/denik/) and enable sync once per device to keep records and photos in sync across Android and the web.
 
 The home page shows the current device date, and the footer displays the installed app version below the author credit.
 
