@@ -1,22 +1,23 @@
-# Deník skákavek 1.0.24-beta
+# Deník skákavek 1.0.25-beta
 
-- Web a webový deník mají informační okno **Cookies a místní úložiště**. Android zobrazuje **Úložiště a soukromí**.
-- Okno je dostupné v češtině, angličtině, němčině, francouzštině a polštině. Znovu ho otevřeš z patičky webu nebo v deníku přes **Účet → Soukromí**.
+- **Hromadné krmení skákavek** umožňuje zapsat krmení více jedincům najednou.
+- **Hromadná péče o snůšky** zapisuje krmení i svleky. Pro každou snůšku lze určit rozsah péče a výsledný instar. Záznamy lze před uložením zkontrolovat a poslední dávku vrátit, pokud se její položky mezitím nezměnily.
+- **Přírůstky → Naplánovat pár** porovná druh, lokalitu a dostupný rodokmen. Z vybraného páru lze předvyplnit novou snůšku.
 
-Aktualizaci nainstaluj přes stávající aplikaci. Zálohu najdeš v části **Účet a zálohy**.
+Změny jsou dostupné na webu i na Androidu ve všech pěti jazycích.
 
 ## English
 
-The website and web journal now show **Cookies and local storage**. On Android, the notice is called **Storage and privacy**. It is available in all five languages and can be reopened in the website footer or under **Account → Privacy**.
+Log feeding for multiple spiders, record feeding and molts for multiple clutches, and check a potential pair’s pedigree before using it to prefill a new clutch.
 
 ## Deutsch
 
-Auf der Website und im Web-Tagebuch gibt es den Hinweis **Cookies und lokaler Speicher**. Auf Android heißt er **Speicherung und Datenschutz**. Er ist in allen fünf Sprachen verfügbar und lässt sich unten auf der Website oder unter **Konto → Datenschutz** erneut öffnen.
+Fütterungen für mehrere Tiere sowie Fütterungen und Häutungen für mehrere Gelege gemeinsam erfassen. Vor dem Anlegen eines Geleges die Stammbäume des gewählten Paares prüfen.
 
 ## Français
 
-Le site et le journal web affichent une notice **Cookies et stockage local**. Sur Android, elle s’intitule **Stockage et confidentialité**. Elle est disponible dans les cinq langues et reste accessible en bas du site ou dans **Compte → Confidentialité**.
+Enregistrez le nourrissage de plusieurs araignées ainsi que les nourrissages et les mues de plusieurs pontes. Vérifiez le pedigree du couple avant de préremplir une nouvelle ponte.
 
 ## Polski
 
-Strona i dziennik w przeglądarce pokazują informację **Pliki cookie i pamięć lokalna**. Na Androidzie ma ona nazwę **Pamięć i prywatność**. Jest dostępna w pięciu językach i można ją ponownie otworzyć w stopce strony lub w sekcji **Konto → Prywatność**.
+Zapisuj zbiorczo karmienie osobników oraz karmienie i wylinki kokonów. Sprawdź rodowód pary przed wypełnieniem danych nowego kokonu.
