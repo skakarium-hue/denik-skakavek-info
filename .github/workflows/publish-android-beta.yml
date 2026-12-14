@@ -1,9 +1,12 @@
+# Stage a new APK before committing its metadata, without adding binary data to Git.
+# gh release create vX.Y.Z-beta Denik_skakavek_X.Y.Z-beta.apk --draft --prerelease --title "Deník skákavek X.Y.Z-beta · Android" --notes-file RELEASE_NOTES.md
+# Push release-info.json, SHA256SUMS.txt and release notes together. A rerun
+# verifies an already published release without overwriting its assets.
 name: Publish Android beta
 on:
   push:
     branches: [main]
     paths:
-      - '.release-parts/**'
       - '.github/workflows/publish-android-beta.yml'
       - 'SHA256SUMS.txt'
       - 'release-info.json'
@@ -18,36 +21,33 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out distribution files
-        uses: actions/checkout@v4
-      - name: Assemble and verify APK
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/skakarium-release"
-          apk="$(jq -er .file release-info.json)"
-          version="$(jq -er .version release-info.json)"
-          size="$(jq -er .sizeBytes release-info.json)"
-          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+-beta$ ]]
-          [[ "$apk" == "Denik_skakavek_${version}.apk" ]]
-          cat ".release-parts/$apk".part[0-9][0-9] > "$RUNNER_TEMP/skakarium-release/$apk"
-          cp SHA256SUMS.txt "$RUNNER_TEMP/skakarium-release/SHA256SUMS.txt"
-          cd "$RUNNER_TEMP/skakarium-release"
-          sha256sum -c SHA256SUMS.txt
-          test "$(stat -c %s "$apk")" = "$size"
-      - name: Publish beta release
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the release asset and publish only verified drafts
         env:
           GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
         shell: bash
         run: |
           set -euo pipefail
-          version="$(jq -er .version release-info.json)"
+          api="repos/$GITHUB_REPOSITORY/releases"
+          apk=$(jq -er .file release-info.json)
+          version=$(jq -er .version release-info.json)
+          size=$(jq -er .sizeBytes release-info.json)
+          sha=$(jq -er .sha256 release-info.json)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+-beta$ ]]
+          [[ "$apk" == "Denik_skakavek_${version}.apk" && "$sha" =~ ^[a-f0-9]{64}$ ]]
           tag="v$version"
-          apk="$RUNNER_TEMP/skakarium-release/$(jq -er .file release-info.json)"
-          sums="$RUNNER_TEMP/skakarium-release/SHA256SUMS.txt"
-          if gh release view "$tag" >/dev/null 2>&1; then
-            gh release upload "$tag" "$apk" "$sums" --clobber
-          else
-            gh release create "$tag" "$apk" "$sums" --prerelease --target "$GITHUB_SHA" --title "Deník skákavek $version · Android" --notes-file RELEASE_NOTES.md
+          release=$(gh api --paginate "$api?per_page=100" | jq -sce --arg tag "$tag" 'add | map(select(.tag_name==$tag)) | if length==1 then .[0] else error("Stage the APK in a draft release first") end')
+          id=$(jq -er .id <<< "$release")
+          asset=$(jq -er --arg file "$apk" '.assets[] | select(.name==$file) | .id' <<< "$release")
+          dir=$(mktemp -d)
+          gh api "$api/assets/$asset" -H "Accept: application/octet-stream" > "$dir/$apk"
+          [[ "$(stat -c %s "$dir/$apk")" == "$size" ]]
+          echo "$sha  $dir/$apk" | sha256sum -c -
+          (cd "$dir" && sha256sum -c "$GITHUB_WORKSPACE/SHA256SUMS.txt")
+          if [[ $(jq -r .draft <<< "$release") == true ]]; then
+            gh release upload "$tag" SHA256SUMS.txt --clobber
+            jq -n --rawfile body RELEASE_NOTES.md --arg target "$GITHUB_SHA" '{body:$body,target_commitish:$target,prerelease:true,draft:false}' |
+              gh api -X PATCH "$api/$id" --input - --silent
           fi
