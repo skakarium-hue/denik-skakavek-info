@@ -1,21 +1,31 @@
-# Deník skákavek 1.0.27-beta
+# Deník skákavek 1.0.28-beta
 
-## Česky
+## Terária a připomínky
 
-- Na kartě skákavky si můžeš vybrat hlavní fotografii.
+- Vybrat vše respektuje filtry a uhynulé skákavky se v teráriích nezobrazují.
+- Historie rosení a čištění se rozbaluje po dnech, pět dnů na stránku.
+- Zvoneček najdeš vedle nastavení a účtu.
 
-## English
+## Enclosures and reminders
 
-- Choose a cover photo for each spider profile.
+- Select all respects filters. Deceased spiders are hidden from enclosure care.
+- Expand misting and cleaning history by day, five days per page.
+- The bell is next to settings and account.
 
-## Deutsch
+## Terrarien und Erinnerungen
 
-- Wähle ein Titelbild für jedes Spinnenprofil.
+- Alle auswählen berücksichtigt Filter. Verstorbene Spinnen werden ausgeblendet.
+- Sprühen und Reinigung nach Tagen aufklappen, fünf Tage pro Seite.
+- Die Glocke steht neben Einstellungen und Konto.
 
-## Français
+## Terrariums et rappels
 
-- Choisis la photo principale de chaque fiche.
+- Tout sélectionner respecte les filtres. Les araignées décédées sont masquées dans les terrariums.
+- Déplie les brumisations et nettoyages par jour, cinq jours par page.
+- La cloche se trouve à côté des réglages et du compte.
 
-## Polski
+## Terraria i przypomnienia
 
-- Wybierz główne zdjęcie na karcie każdego pająka.
+- Zaznacz wszystko uwzględnia filtry. Padłe skakuny są ukryte w terrariach.
+- Rozwijaj historię zraszania i czyszczenia według dni, po pięć dni na stronę.
+- Dzwonek znajdziesz obok ustawień i konta.

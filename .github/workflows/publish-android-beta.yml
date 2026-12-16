@@ -38,6 +38,18 @@ jobs:
           [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+-beta$ ]]
           [[ "$apk" == "Denik_skakavek_${version}.apk" && "$sha" =~ ^[a-f0-9]{64}$ ]]
           tag="v$version"
+          # Stage the verified APK without adding binaries to the tracked tree.
+          if jq -e '.stagedBlobs | length > 0' release-info.json >/dev/null && ! gh release view "$tag" >/dev/null 2>&1; then
+            dir=$(mktemp -d)
+            while read -r part; do
+              [[ "$part" =~ ^[0-9a-f]{40}$ ]]
+              gh api "repos/$GITHUB_REPOSITORY/git/blobs/$part" --jq .content | base64 -d >> "$dir/$apk"
+            done < <(jq -r '.stagedBlobs[]' release-info.json)
+            [[ "$(stat -c %s "$dir/$apk")" == "$size" ]]
+            echo "$sha  $dir/$apk" | sha256sum -c -
+            (cd "$dir" && sha256sum -c "$GITHUB_WORKSPACE/SHA256SUMS.txt")
+            gh release create "$tag" "$dir/$apk" --draft --prerelease --target "$GITHUB_SHA" --title "Deník skákavek $version · Android" --notes-file RELEASE_NOTES.md
+          fi
           release=$(gh api --paginate "$api?per_page=100" | jq -sce --arg tag "$tag" 'add | map(select(.tag_name==$tag)) | if length==1 then .[0] else error("Stage the APK in a draft release first") end')
           id=$(jq -er .id <<< "$release")
           asset=$(jq -er --arg file "$apk" '.assets[] | select(.name==$file) | .id' <<< "$release")
