@@ -6,7 +6,7 @@ Přehledný pomocník pro každodenní péči o skákavky i plánování chovu. 
 
 **[Otevřít webový Deník skákavek na Spidary](https://spidary.com/denik/)**
 
-**[⬇ Stáhnout Deník skákavek 1.0.28-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.28-beta/Denik_skakavek_1.0.28-beta.apk)**
+**[⬇ Stáhnout Deník skákavek 1.0.29-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.29-beta/Denik_skakavek_1.0.29-beta.apk)**
 
 [Úvodní stránka Spidary](https://spidary.com/) · [Všechna vydání a instalační soubory](https://github.com/skakarium-hue/denik-skakavek-info/releases)
 
@@ -23,6 +23,23 @@ Nově titulní stránka zobrazuje aktuální datum podle zařízení. Číslo ve
 Nová verze lépe centruje pavoučka ve fotografiích. Výřez lze doladit tlačítkem v galerii; použije se také v kartách a rodokmenu a přenese se se zálohou.
 
 Vyhledávání cen nyní ve výchozím přehledu ukazuje jen nabídky s nedávno ověřenou dostupností. Vyprodané, starší a neověřené položky lze zobrazit přepínačem a zůstávají v historii.
+
+## Novinky 1.0.29-beta
+
+> **Přechod na 1.0.29-beta v Androidu:** aplikace má nový podpis, proto se přes starou verzi nenainstaluje. Stačí to udělat jednou, webového deníku se to netýká.
+>
+> 1. Zálohuj: v části **Účet a zálohy** zvol **Stáhnout zálohu evidence** a soubor ulož mimo telefon. Pokud používáš synchronizaci, počkej, až doběhne.
+> 2. Odinstaluj starou aplikaci. Odinstalace smaže data v telefonu, proto vždy nejdřív zálohu.
+> 3. Nainstaluj novou verzi a přihlas se stejným účtem.
+> 4. Data se vrátí synchronizací, nebo je nahraj v části **Účet a zálohy** přes **Nahrát zálohu**.
+
+- Zdravotní deník na kartě jedince: pozorování, stav a provedená opatření.
+- Evidence páření propojená se snůškami a výsledky líhnutí.
+- Denní plán péče a měsíční kalendář s grafem.
+- Graf velikosti a časová osa odchovu, rychlejší hromadné krmení.
+- Opravy stadia na kartě a porovnání cen, srozumitelnější hlášky záložního e-mailu.
+
+Všechny změny najdeš na [spidary.com](https://spidary.com/#aktualizace).
 
 ## Novinky 1.0.28-beta
 
@@ -62,7 +79,9 @@ Součástí projektu je také porovnávání nabídek a historie cen. Tuto onlin
 3. Pokud Android požádá o povolení instalace z tohoto zdroje, povolte ji pro aplikaci, ze které instalační soubor otevíráte, a vraťte se k instalaci.
 4. Dokončete instalaci a otevřete Deník skákavek.
 
-Při aktualizaci nejprve vytvořte zálohu přes **Účet → Účet a zálohy** a uchovejte ji i mimo zařízení. Novou verzi instalujte jako aktualizaci stávající aplikace. Pokud Android aktualizaci odmítne, aplikaci před vyřešením příčiny neodinstalovávejte: odinstalace může smazat místní evidenci.
+Při aktualizaci nejprve vytvořte zálohu přes **Účet → Účet a zálohy** a uchovejte ji i mimo zařízení.
+
+**Přechod na 1.0.29-beta:** tato verze má nový podpis, proto je potřeba jednou starou aplikaci po záloze a dokončené synchronizaci odinstalovat a novou nainstalovat (postup je v Novinkách výše). Další verze po 1.0.29-beta se už instalují jako aktualizace stávající aplikace. Pokud Android aktualizaci odmítne a nejde o přechod na 1.0.29-beta, aplikaci před vyřešením příčiny neodinstalovávejte: odinstalace smaže místní evidenci.
 
 Evidence je dostupná offline. Pro propojení se přihlas stejným účtem na webu i v Androidu a zapni synchronizaci v **Účet → Účet a zálohy** jednou na každém zařízení. Začni tam, kde máš aktuální evidenci. Poté se karty, péče, rodokmeny, snůšky a fotografie přenášejí automaticky oběma směry.
 
@@ -78,12 +97,12 @@ Použijte [Issues](https://github.com/skakarium-hue/denik-skakavek-info/issues).
 
 ## Ověření souboru
 
-Verze: **1.0.28-beta** · sestavení: **70** · velikost APK: **22 964 138 bajtů**.
+Verze: **1.0.29-beta** · sestavení: **87** · velikost APK: **21 589 867 bajtů**.
 
 Kontrolní součet SHA-256 instalačního souboru:
 
 ```text
-bb3e0a9d8040dbba22d32a66d586e94d2599f90c30bea70d644782a7a7ae89d1
+2b47e4f303805b775d33f4afca5ba3e73564fe78e07a31fa00b4df91c38b6062
 ```
 
 Soubor `SHA256SUMS.txt` je přiložen také u vydání. Pro instalaci stáhněte `.apk`, nikoli automaticky nabízený archiv „Source code“.
@@ -94,9 +113,11 @@ Soubor `SHA256SUMS.txt` je přiložen také u vydání. Pro instalaci stáhněte
 
 **Jumping Spider Diary by Skákárium** helps keep individual spider records, photos, feeding and molt logs, instars, pedigrees and clutch records in one place. It also provides printable record cards, backup export/import, shared guides and appearance settings.
 
-**[Download the Android app — 1.0.28-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.28-beta/Denik_skakavek_1.0.28-beta.apk)**
+**[Download the Android app — 1.0.29-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.29-beta/Denik_skakavek_1.0.29-beta.apk)**
 
-This is an Android beta distributed as an APK. Open the downloaded file on your Android phone or tablet and follow the installation prompts. Before updating, export and keep a backup of your records. Install over the existing app; do not uninstall it to resolve an update problem before protecting your local data.
+This is an Android beta distributed as an APK. Open the downloaded file on your Android phone or tablet and follow the installation prompts. Before updating, export and keep a backup of your records.
+
+**Switching to 1.0.29-beta:** the app has a new signature and will not install over the old version. Download a backup (**Account and backups → Download collection backup**) and let sync finish, uninstall the old app, install the new one, sign in with the same account and restore your data through sync or **Upload backup**. This is needed only once; later versions install over the existing app.
 
 Records are stored on your device. Sign-in and online services need an internet connection. Price search is being improved and may not cover all listings. Google Play and iPhone/iPad releases are possible future developments. Open [Spidary on the web](https://spidary.com/denik/) and enable sync once per device to keep records and photos in sync across Android and the web.
 
@@ -112,7 +133,9 @@ Price search now defaults to recently verified available offers. Sold-out, older
 
 **Springspinnen-Tagebuch von Skákárium** für Einzeltiere, Fütterung, Häutungen, Stammbäume und Gelege. Die Android-Version bietet den Export und die Wiederherstellung von Sicherungen sowie druckbare Tierkarten mit Stammbaum.
 
-[Android-App herunterladen — 1.0.28-beta](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.28-beta/Denik_skakavek_1.0.28-beta.apk)
+[Android-App herunterladen — 1.0.29-beta](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.29-beta/Denik_skakavek_1.0.29-beta.apk)
+
+**Umstieg auf 1.0.29-beta:** Die App hat eine neue Signatur und lässt sich nicht über die alte Version installieren. Sicherung herunterladen (**Konto und Sicherungen → Bestandssicherung herunterladen**) und Synchronisierung abschließen lassen, alte App deinstallieren, neue installieren und Daten per Synchronisierung oder **Sicherung hochladen** wiederherstellen. Nur einmal nötig.
 
 Die Startseite zeigt das aktuelle Datum des Geräts. Unter dem Namen der Autorin steht die installierte App-Version.
 
@@ -126,7 +149,9 @@ Die Preissuche zeigt standardmäßig nur Angebote mit kürzlich geprüfter Verf�
 
 **Le journal des araignées sauteuses de Skákárium** regroupe les fiches individuelles, les repas, les mues, les pedigrees et les pontes. La version Android permet d’exporter et de restaurer des sauvegardes et d’imprimer une fiche avec pedigree.
 
-[Télécharger l’application Android — 1.0.28-beta](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.28-beta/Denik_skakavek_1.0.28-beta.apk)
+[Télécharger l’application Android — 1.0.29-beta](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.29-beta/Denik_skakavek_1.0.29-beta.apk)
+
+**Passage à 1.0.29-beta :** l’application a une nouvelle signature et ne s’installe pas par-dessus l’ancienne version. Télécharge une sauvegarde (**Compte et sauvegardes → Télécharger la sauvegarde de l’élevage**) et laisse la synchronisation se terminer, désinstalle l’ancienne application, installe la nouvelle et restaure les données par la synchronisation ou **Importer une sauvegarde**. Une seule fois.
 
 La page d’accueil affiche la date actuelle de l’appareil. La version installée apparaît sous le nom de l’autrice en bas de page.
 
@@ -151,4 +176,6 @@ Zveřejnění těchto stránek samo o sobě neuděluje oprávnění k používá
 
 Spidary to dziennik skakunów z kartami, zdjęciami, rodowodami, wpisami o opiece i etykietami do druku. Wybierz **Polski** w menu języków dziennika.
 
-[Otwórz dziennik w przeglądarce](https://spidary.com/denik/) · [Pobierz aplikację na Androida 1.0.28-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.28-beta/Denik_skakavek_1.0.28-beta.apk)
+[Otwórz dziennik w przeglądarce](https://spidary.com/denik/) · [Pobierz aplikację na Androida 1.0.29-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.29-beta/Denik_skakavek_1.0.29-beta.apk)
+
+**Przejście na 1.0.29-beta:** aplikacja ma nowy podpis i nie zainstaluje się na starej wersji. Pobierz kopię (**Konto i kopie zapasowe → Pobierz kopię zapasową hodowli**) i poczekaj na koniec synchronizacji, odinstaluj starą aplikację, zainstaluj nową i przywróć dane przez synchronizację lub **Prześlij kopię zapasową**. Tylko raz.
