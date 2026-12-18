@@ -1,31 +1,47 @@
-# Deník skákavek 1.0.28-beta
+# Deník skákavek 1.0.29-beta
 
-## Terária a připomínky
+## Zdravotní deník, páření a denní plán
 
-- Vybrat vše respektuje filtry a uhynulé skákavky se v teráriích nezobrazují.
-- Historie rosení a čištění se rozbaluje po dnech, pět dnů na stránku.
-- Zvoneček najdeš vedle nastavení a účtu.
+> **Před instalací:** aplikace má nový podpis a přes starou verzi se nenainstaluje. Stáhni zálohu (Účet a zálohy → Stáhnout zálohu evidence) a nech doběhnout synchronizaci, starou aplikaci odinstaluj, nainstaluj novou a data obnov synchronizací nebo přes Nahrát zálohu. Stačí jednou.
 
-## Enclosures and reminders
+- Zdravotní deník na kartě jedince: pozorování, stav a provedená opatření.
+- Evidence páření propojená se snůškami a výsledky líhnutí.
+- Denní plán péče a měsíční kalendář s grafem.
+- Graf velikosti a časová osa odchovu, rychlejší hromadné krmení.
+- Opravy stadia na kartě a porovnání cen, srozumitelnější hlášky záložního e-mailu.
 
-- Select all respects filters. Deceased spiders are hidden from enclosure care.
-- Expand misting and cleaning history by day, five days per page.
-- The bell is next to settings and account.
+Všechny změny: https://spidary.com/#aktualizace
 
-## Terrarien und Erinnerungen
+## Health log, mating and daily plan
 
-- Alle auswählen berücksichtigt Filter. Verstorbene Spinnen werden ausgeblendet.
-- Sprühen und Reinigung nach Tagen aufklappen, fünf Tage pro Seite.
-- Die Glocke steht neben Einstellungen und Konto.
+> **Before installing:** the app has a new signature and will not install over the old version. Download a backup (Account and backups → Download collection backup) and let sync finish, uninstall the old app, install the new one and restore your data through sync or Upload backup. Needed only once.
 
-## Terrariums et rappels
+- Health log on each profile: observations, condition and actions taken.
+- Mating records linked to clutches and hatching results.
+- Daily care plan and monthly calendar with a chart.
+- Size chart and rearing timeline, faster bulk feeding.
+- Fixes for the instar on profiles and price comparison, clearer backup email messages.
 
-- Tout sélectionner respecte les filtres. Les araignées décédées sont masquées dans les terrariums.
-- Déplie les brumisations et nettoyages par jour, cinq jours par page.
-- La cloche se trouve à côté des réglages et du compte.
+## Gesundheitstagebuch, Paarung und Tagesplan
 
-## Terraria i przypomnienia
+> **Vor der Installation:** Die App hat eine neue Signatur und lässt sich nicht über die alte Version installieren. Sicherung herunterladen (Konto und Sicherungen → Bestandssicherung herunterladen) und Synchronisierung abschließen lassen, alte App deinstallieren, neue installieren und Daten per Synchronisierung oder Sicherung hochladen wiederherstellen. Nur einmal nötig.
 
-- Zaznacz wszystko uwzględnia filtry. Padłe skakuny są ukryte w terrariach.
-- Rozwijaj historię zraszania i czyszczenia według dni, po pięć dni na stronę.
-- Dzwonek znajdziesz obok ustawień i konta.
+- Gesundheitstagebuch auf der Tierkarte: Beobachtungen, Zustand und Maßnahmen.
+- Paarungen mit Gelegen und Schlupfergebnissen verknüpft.
+- Täglicher Pflegeplan und Monatskalender mit Diagramm.
+
+## Journal de santé, accouplements et plan du jour
+
+> **Avant l’installation :** l’application a une nouvelle signature et ne s’installe pas par-dessus l’ancienne version. Télécharge une sauvegarde (Compte et sauvegardes → Télécharger la sauvegarde de l’élevage) et laisse la synchronisation se terminer, désinstalle l’ancienne application, installe la nouvelle et restaure les données par la synchronisation ou Importer une sauvegarde. Une seule fois.
+
+- Journal de santé sur la fiche : observations, état et mesures prises.
+- Accouplements liés aux pontes et aux éclosions.
+- Plan de soins du jour et calendrier mensuel avec graphique.
+
+## Dziennik zdrowia, kojarzenia i plan dnia
+
+> **Przed instalacją:** aplikacja ma nowy podpis i nie zainstaluje się na starej wersji. Pobierz kopię (Konto i kopie zapasowe → Pobierz kopię zapasową hodowli) i poczekaj na koniec synchronizacji, odinstaluj starą aplikację, zainstaluj nową i przywróć dane przez synchronizację lub Prześlij kopię zapasową. Tylko raz.
+
+- Dziennik zdrowia na karcie: obserwacje, stan i podjęte działania.
+- Kojarzenia powiązane z kokonami i wynikami wylęgu.
+- Dzienny plan opieki i kalendarz miesięczny z wykresem.
