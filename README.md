@@ -6,7 +6,7 @@ Přehledný pomocník pro každodenní péči o skákavky i plánování chovu. 
 
 **[Otevřít webový Deník skákavek na Spidary](https://spidary.com/denik/)**
 
-**[⬇ Stáhnout Deník skákavek 1.0.29-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.29-beta/Denik_skakavek_1.0.29-beta.apk)**
+**[⬇ Stáhnout Deník skákavek 1.0.30-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.30-beta/Denik_skakavek_1.0.30-beta.apk)**
 
 [Úvodní stránka Spidary](https://spidary.com/) · [Všechna vydání a instalační soubory](https://github.com/skakarium-hue/denik-skakavek-info/releases)
 
@@ -23,6 +23,13 @@ Nově titulní stránka zobrazuje aktuální datum podle zařízení. Číslo ve
 Nová verze lépe centruje pavoučka ve fotografiích. Výřez lze doladit tlačítkem v galerii; použije se také v kartách a rodokmenu a přenese se se zálohou.
 
 Vyhledávání cen nyní ve výchozím přehledu ukazuje jen nabídky s nedávno ověřenou dostupností. Vyprodané, starší a neověřené položky lze zobrazit přepínačem a zůstávají v historii.
+
+## Novinky 1.0.30-beta
+
+- Terarijní burzy v Evropě: pod měsíčním kalendářem panel Nejbližší burzy podle zemí, které si vybereš.
+- Burzu uložíš do kalendáře v telefonu s připomínkou den předem.
+- Nové burzy a změny termínů se do aplikace stahují samy ze spidary.com, bez nové verze.
+- Máš-li 1.0.29-beta, nainstaluj novou verzi rovnou přes ni.
 
 ## Novinky 1.0.29-beta
 
@@ -97,12 +104,12 @@ Použijte [Issues](https://github.com/skakarium-hue/denik-skakavek-info/issues).
 
 ## Ověření souboru
 
-Verze: **1.0.29-beta** · sestavení: **87** · velikost APK: **21 589 867 bajtů**.
+Verze: **1.0.30-beta** · sestavení: **116** · velikost APK: **21 606 331 bajtů**.
 
 Kontrolní součet SHA-256 instalačního souboru:
 
 ```text
-2b47e4f303805b775d33f4afca5ba3e73564fe78e07a31fa00b4df91c38b6062
+037ad03b76857155ced6f443a163285658e7ec7a33e36925caa7a00839efb5f5
 ```
 
 Soubor `SHA256SUMS.txt` je přiložen také u vydání. Pro instalaci stáhněte `.apk`, nikoli automaticky nabízený archiv „Source code“.
@@ -113,7 +120,7 @@ Soubor `SHA256SUMS.txt` je přiložen také u vydání. Pro instalaci stáhněte
 
 **Jumping Spider Diary by Skákárium** helps keep individual spider records, photos, feeding and molt logs, instars, pedigrees and clutch records in one place. It also provides printable record cards, backup export/import, shared guides and appearance settings.
 
-**[Download the Android app — 1.0.29-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.29-beta/Denik_skakavek_1.0.29-beta.apk)**
+**[Download the Android app — 1.0.30-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.30-beta/Denik_skakavek_1.0.30-beta.apk)**
 
 This is an Android beta distributed as an APK. Open the downloaded file on your Android phone or tablet and follow the installation prompts. Before updating, export and keep a backup of your records.
 
@@ -133,7 +140,7 @@ Price search now defaults to recently verified available offers. Sold-out, older
 
 **Springspinnen-Tagebuch von Skákárium** für Einzeltiere, Fütterung, Häutungen, Stammbäume und Gelege. Die Android-Version bietet den Export und die Wiederherstellung von Sicherungen sowie druckbare Tierkarten mit Stammbaum.
 
-[Android-App herunterladen — 1.0.29-beta](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.29-beta/Denik_skakavek_1.0.29-beta.apk)
+[Android-App herunterladen — 1.0.30-beta](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.30-beta/Denik_skakavek_1.0.30-beta.apk)
 
 **Umstieg auf 1.0.29-beta:** Die App hat eine neue Signatur und lässt sich nicht über die alte Version installieren. Sicherung herunterladen (**Konto und Sicherungen → Bestandssicherung herunterladen**) und Synchronisierung abschließen lassen, alte App deinstallieren, neue installieren und Daten per Synchronisierung oder **Sicherung hochladen** wiederherstellen. Nur einmal nötig.
 
@@ -149,7 +156,7 @@ Die Preissuche zeigt standardmäßig nur Angebote mit kürzlich geprüfter Verf�
 
 **Le journal des araignées sauteuses de Skákárium** regroupe les fiches individuelles, les repas, les mues, les pedigrees et les pontes. La version Android permet d’exporter et de restaurer des sauvegardes et d’imprimer une fiche avec pedigree.
 
-[Télécharger l’application Android — 1.0.29-beta](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.29-beta/Denik_skakavek_1.0.29-beta.apk)
+[Télécharger l’application Android — 1.0.30-beta](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.30-beta/Denik_skakavek_1.0.30-beta.apk)
 
 **Passage à 1.0.29-beta :** l’application a une nouvelle signature et ne s’installe pas par-dessus l’ancienne version. Télécharge une sauvegarde (**Compte et sauvegardes → Télécharger la sauvegarde de l’élevage**) et laisse la synchronisation se terminer, désinstalle l’ancienne application, installe la nouvelle et restaure les données par la synchronisation ou **Importer une sauvegarde**. Une seule fois.
 
@@ -176,6 +183,6 @@ Zveřejnění těchto stránek samo o sobě neuděluje oprávnění k používá
 
 Spidary to dziennik skakunów z kartami, zdjęciami, rodowodami, wpisami o opiece i etykietami do druku. Wybierz **Polski** w menu języków dziennika.
 
-[Otwórz dziennik w przeglądarce](https://spidary.com/denik/) · [Pobierz aplikację na Androida 1.0.29-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.29-beta/Denik_skakavek_1.0.29-beta.apk)
+[Otwórz dziennik w przeglądarce](https://spidary.com/denik/) · [Pobierz aplikację na Androida 1.0.30-beta (.apk)](https://github.com/skakarium-hue/denik-skakavek-info/releases/download/v1.0.30-beta/Denik_skakavek_1.0.30-beta.apk)
 
 **Przejście na 1.0.29-beta:** aplikacja ma nowy podpis i nie zainstaluje się na starej wersji. Pobierz kopię (**Konto i kopie zapasowe → Pobierz kopię zapasową hodowli**) i poczekaj na koniec synchronizacji, odinstaluj starą aplikację, zainstaluj nową i przywróć dane przez synchronizację lub **Prześlij kopię zapasową**. Tylko raz.
