@@ -29,6 +29,7 @@ Vyhledávání cen nyní ve výchozím přehledu ukazuje jen nabídky s nedávno
 - Terarijní burzy v Evropě: pod měsíčním kalendářem panel Nejbližší burzy podle zemí, které si vybereš.
 - Burzu uložíš do kalendáře v telefonu s připomínkou den předem.
 - Nové burzy a změny termínů se do aplikace stahují samy ze spidary.com, bez nové verze.
+- Nová Encyklopedie na spidary.com: 131 skákavek a 37 stepníků s fotografiemi, rozšířením a popisem, u chovaných druhů i s péčí.
 - Máš-li 1.0.29-beta, nainstaluj novou verzi rovnou přes ni.
 
 ## Novinky 1.0.29-beta

@@ -62,4 +62,7 @@ jobs:
             gh release upload "$tag" SHA256SUMS.txt --clobber
             jq -n --rawfile body RELEASE_NOTES.md --arg target "$GITHUB_SHA" '{body:$body,target_commitish:$target,prerelease:true,draft:false}' |
               gh api -X PATCH "$api/$id" --input - --silent
+          elif [[ "$(jq -r .body <<< "$release")" != "$(cat RELEASE_NOTES.md)" ]]; then
+            # Already published: only the release notes text follows RELEASE_NOTES.md, the APK never changes.
+            jq -n --rawfile body RELEASE_NOTES.md '{body:$body}' | gh api -X PATCH "$api/$id" --input - --silent
           fi
