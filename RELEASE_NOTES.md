@@ -1,47 +1,46 @@
-# Deník skákavek 1.0.29-beta
+# Deník skákavek 1.0.30-beta
 
-## Zdravotní deník, páření a denní plán
+## Terarijní burzy v Evropě
 
-> **Před instalací:** aplikace má nový podpis a přes starou verzi se nenainstaluje. Stáhni zálohu (Účet a zálohy → Stáhnout zálohu evidence) a nech doběhnout synchronizaci, starou aplikaci odinstaluj, nainstaluj novou a data obnov synchronizací nebo přes Nahrát zálohu. Stačí jednou.
+> **Instalace:** máš-li verzi 1.0.29-beta, nainstaluj novou rovnou přes ni. Ze starších verzí platí jednorázový přechod: stáhni zálohu (Účet a zálohy → Stáhnout zálohu evidence), nech doběhnout synchronizaci, starou aplikaci odinstaluj, nainstaluj novou a data obnov synchronizací nebo přes Nahrát zálohu.
 
-- Zdravotní deník na kartě jedince: pozorování, stav a provedená opatření.
-- Evidence páření propojená se snůškami a výsledky líhnutí.
-- Denní plán péče a měsíční kalendář s grafem.
-- Graf velikosti a časová osa odchovu, rychlejší hromadné krmení.
-- Opravy stadia na kartě a porovnání cen, srozumitelnější hlášky záložního e-mailu.
+- Pod měsíčním kalendářem panel Nejbližší burzy podle zemí, které si vybereš.
+- Burzu uložíš do kalendáře v telefonu s připomínkou den předem.
+- Nové burzy a změny termínů se do aplikace stahují samy ze spidary.com, bez nové verze.
 
+Celý kalendář burz s mapou: https://spidary.com/burzy/
 Všechny změny: https://spidary.com/#aktualizace
 
-## Health log, mating and daily plan
+## Reptile fairs across Europe
 
-> **Before installing:** the app has a new signature and will not install over the old version. Download a backup (Account and backups → Download collection backup) and let sync finish, uninstall the old app, install the new one and restore your data through sync or Upload backup. Needed only once.
+> **Installing:** if you have 1.0.29-beta, install the new version straight over it. Older versions need a one-time switch: download a backup (Account and backups → Download collection backup), let sync finish, uninstall the old app, install the new one and restore your data through sync or Upload backup.
 
-- Health log on each profile: observations, condition and actions taken.
-- Mating records linked to clutches and hatching results.
-- Daily care plan and monthly calendar with a chart.
-- Size chart and rearing timeline, faster bulk feeding.
-- Fixes for the instar on profiles and price comparison, clearer backup email messages.
+- An Upcoming fairs panel under the monthly calendar, for the countries you choose.
+- Save a fair to your phone’s calendar with a reminder the day before.
+- New fairs and date changes download into the app from spidary.com by themselves, with no new version needed.
 
-## Gesundheitstagebuch, Paarung und Tagesplan
+Full fair calendar with a map: https://spidary.com/burzy/en/
 
-> **Vor der Installation:** Die App hat eine neue Signatur und lässt sich nicht über die alte Version installieren. Sicherung herunterladen (Konto und Sicherungen → Bestandssicherung herunterladen) und Synchronisierung abschließen lassen, alte App deinstallieren, neue installieren und Daten per Synchronisierung oder Sicherung hochladen wiederherstellen. Nur einmal nötig.
+## Terrarienbörsen in Europa
 
-- Gesundheitstagebuch auf der Tierkarte: Beobachtungen, Zustand und Maßnahmen.
-- Paarungen mit Gelegen und Schlupfergebnissen verknüpft.
-- Täglicher Pflegeplan und Monatskalender mit Diagramm.
+> **Installation:** Mit 1.0.29-beta installierst du die neue Version direkt darüber. Ältere Versionen brauchen einen einmaligen Wechsel: Sicherung herunterladen (Konto und Sicherungen → Bestandssicherung herunterladen), Synchronisierung abschließen lassen, alte App deinstallieren, neue installieren und Daten per Synchronisierung oder Sicherung hochladen wiederherstellen.
 
-## Journal de santé, accouplements et plan du jour
+- Unter dem Monatskalender ein Feld „Nächste Börsen“ für die Länder deiner Wahl.
+- Speichere eine Börse im Kalender deines Handys, mit Erinnerung am Vortag.
+- Neue Börsen und geänderte Termine lädt die App selbst von spidary.com, ohne neue Version.
 
-> **Avant l’installation :** l’application a une nouvelle signature et ne s’installe pas par-dessus l’ancienne version. Télécharge une sauvegarde (Compte et sauvegardes → Télécharger la sauvegarde de l’élevage) et laisse la synchronisation se terminer, désinstalle l’ancienne application, installe la nouvelle et restaure les données par la synchronisation ou Importer une sauvegarde. Une seule fois.
+## Bourses terrariophiles en Europe
 
-- Journal de santé sur la fiche : observations, état et mesures prises.
-- Accouplements liés aux pontes et aux éclosions.
-- Plan de soins du jour et calendrier mensuel avec graphique.
+> **Installation :** avec la 1.0.29-beta, installe la nouvelle version directement par-dessus. Les versions plus anciennes demandent un passage unique : télécharge une sauvegarde (Compte et sauvegardes → Télécharger la sauvegarde de l’élevage), laisse la synchronisation se terminer, désinstalle l’ancienne application, installe la nouvelle et restaure les données par la synchronisation ou Importer une sauvegarde.
 
-## Dziennik zdrowia, kojarzenia i plan dnia
+- Sous le calendrier mensuel, un encadré « Prochaines bourses » pour les pays de ton choix.
+- Enregistre une bourse dans l’agenda de ton téléphone avec un rappel la veille.
+- Les nouvelles bourses et les changements de date arrivent seuls depuis spidary.com, sans nouvelle version.
 
-> **Przed instalacją:** aplikacja ma nowy podpis i nie zainstaluje się na starej wersji. Pobierz kopię (Konto i kopie zapasowe → Pobierz kopię zapasową hodowli) i poczekaj na koniec synchronizacji, odinstaluj starą aplikację, zainstaluj nową i przywróć dane przez synchronizację lub Prześlij kopię zapasową. Tylko raz.
+## Giełdy terrarystyczne w Europie
 
-- Dziennik zdrowia na karcie: obserwacje, stan i podjęte działania.
-- Kojarzenia powiązane z kokonami i wynikami wylęgu.
-- Dzienny plan opieki i kalendarz miesięczny z wykresem.
+> **Instalacja:** z wersją 1.0.29-beta zainstalujesz nową bezpośrednio na niej. Starsze wersje wymagają jednorazowego przejścia: pobierz kopię (Konto i kopie zapasowe → Pobierz kopię zapasową hodowli), poczekaj na koniec synchronizacji, odinstaluj starą aplikację, zainstaluj nową i przywróć dane przez synchronizację lub Prześlij kopię zapasową.
+
+- Pod kalendarzem miesięcznym panel Najbliższe giełdy dla wybranych krajów.
+- Zapisz giełdę w kalendarzu telefonu z przypomnieniem dzień wcześniej.
+- Nowe giełdy i zmiany terminów aplikacja pobiera sama ze spidary.com, bez nowej wersji.
